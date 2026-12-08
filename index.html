@@ -1,13 +1,90 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>harsha-portfolio</title>
+    <title>Padi Harsha Vardhan | Full-Stack Developer Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Padi Harsha Vardhan — Computer Science & Engineering undergraduate in Hyderabad building full-stack web applications, REST APIs, and real-time interactive experiences."
+    />
+    <meta name="author" content="Padi Harsha Vardhan" />
+    <meta name="theme-color" content="#243B35" />
+    <link rel="canonical" href="https://harsha-portfolio-beta.vercel.app/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Padi Harsha Vardhan — Portfolio" />
+    <meta property="og:url" content="https://harsha-portfolio-beta.vercel.app/" />
+    <meta property="og:title" content="Padi Harsha Vardhan | Full-Stack Developer Portfolio" />
+    <meta
+      property="og:description"
+      content="Computer Science & Engineering undergraduate building full-stack applications, real-time systems, and interactive 3D web experiences."
+    />
+    <meta property="og:image" content="https://harsha-portfolio-beta.vercel.app/og-image.png" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Padi Harsha Vardhan | Full-Stack Developer Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Computer Science & Engineering undergraduate building full-stack applications, real-time systems, and interactive 3D web experiences."
+    />
+    <meta name="twitter:image" content="https://harsha-portfolio-beta.vercel.app/og-image.png" />
+
+    <!-- Typography: Space Grotesk + Plus Jakarta Sans + JetBrains Mono + Instrument Serif accent -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Anti-flash theme initializer -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('phv-theme');
+          var theme =
+            stored === 'dark' || stored === 'light'
+              ? stored
+              : window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+              ? 'dark'
+              : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Padi Harsha Vardhan",
+        "url": "https://harsha-portfolio-beta.vercel.app/",
+        "email": "mailto:padiharsha@gmail.com",
+        "jobTitle": "Computer Science Engineering Undergraduate & Full-Stack Developer",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Hyderabad",
+          "addressRegion": "Telangana",
+          "addressCountry": "IN"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Marri Laxman Reddy Institute of Technology and Management"
+        },
+        "sameAs": [
+          "https://github.com/padi-harsha",
+          "https://linkedin.com/in/p-harsha-vardhan-162863340"
+        ]
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
+    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

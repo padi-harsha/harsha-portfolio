@@ -1,0 +1,87 @@
+:root {
+  /* Core Approved Brand Palette */
+  --brand-forest: #243B35;
+  --brand-sage-muted: #6B8E7B;
+  --brand-sage-soft: #B7C9B1;
+  --brand-ivory: #F1E9D2;
+
+  /* Complementary Editorial Neutrals & Contrast Shades */
+  --forest-deep: #152521;
+  --forest-surface: #1B2E29;
+  --forest-elevated: #2A453E;
+  --ivory-crisp: #FAF7EF;
+  --ivory-warm: #E7DEC3;
+  --sage-accessible: #3D5E4E;
+  --editorial-ochre: #B86443;
+
+  /* Typography */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-editorial: 'Instrument Serif', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Fluid Type Scale */
+  --text-hero: clamp(2.75rem, 6.2vw, 5.75rem);
+  --text-section: clamp(2.125rem, 3.8vw, 3.5rem);
+  --text-project: clamp(1.65rem, 2.3vw, 2.25rem);
+  --text-body: clamp(1rem, 1.05vw, 1.125rem);
+
+  /* Layout */
+  --container-max: 1340px;
+  --gutter: clamp(1.25rem, 4vw, 3.5rem);
+  --section-py: clamp(4.5rem, 8.5vw, 7.5rem);
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-theme: 380ms;
+}
+
+/* Light Theme: Warm Ivory & Crisp Cream balanced with Deep Forest & Sage */
+html[data-theme='light'] {
+  color-scheme: light;
+  --bg-primary: var(--brand-ivory);
+  --bg-surface: var(--ivory-crisp);
+  --bg-subtle: var(--ivory-warm);
+  --bg-elevated: #FFFFFF;
+  --bg-contrast: var(--brand-forest);
+
+  --text-primary: var(--brand-forest);
+  --text-secondary: #2F4942;
+  --text-muted: var(--sage-accessible);
+  --text-on-contrast: var(--brand-ivory);
+
+  --accent-primary: var(--sage-accessible);
+  --accent-secondary: var(--brand-sage-muted);
+  --accent-soft: var(--brand-sage-soft);
+  --accent-warm: var(--editorial-ochre);
+
+  --border-subtle: rgba(36, 59, 53, 0.14);
+  --border-strong: rgba(36, 59, 53, 0.32);
+  --shadow-card: 0 20px 48px -24px rgba(21, 37, 33, 0.18);
+  --shadow-stage: 0 30px 72px -26px rgba(21, 37, 33, 0.24);
+}
+
+/* Dark Theme: Deep Forest primary with Warm Ivory & Soft Sage clarity */
+html[data-theme='dark'] {
+  color-scheme: dark;
+  --bg-primary: var(--brand-forest);
+  --bg-surface: var(--forest-surface);
+  --bg-subtle: var(--forest-deep);
+  --bg-elevated: var(--forest-elevated);
+  --bg-contrast: var(--brand-ivory);
+
+  --text-primary: var(--brand-ivory);
+  --text-secondary: var(--brand-sage-soft);
+  --text-muted: #9DB5A3;
+  --text-on-contrast: var(--brand-forest);
+
+  --accent-primary: var(--brand-sage-soft);
+  --accent-secondary: var(--brand-sage-muted);
+  --accent-soft: var(--forest-elevated);
+  --accent-warm: #D98563;
+
+  --border-subtle: rgba(183, 201, 177, 0.18);
+  --border-strong: rgba(241, 233, 210, 0.34);
+  --shadow-card: 0 24px 56px -22px rgba(10, 19, 17, 0.58);
+  --shadow-stage: 0 34px 80px -24px rgba(7, 14, 12, 0.72);
+}
